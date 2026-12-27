@@ -96,7 +96,7 @@ Fichier servi pour le téléchargement : `files/CV_Fifaliana_Valea.pdf`.
 cp "/chemin/vers/nouveau-cv.pdf" files/CV_Fifaliana_Valea.pdf
 ```
 
-## Formulaire de contact
+<!-- ## Formulaire de contact
 
 Par défaut, aucun backend n’est configuré : la validation reste active, puis un `mailto:` s’ouvre. Aucun faux succès n’est affiché.
 
@@ -107,7 +107,7 @@ Pour activer l’envoi réel avec [Formspree](https://formspree.io/) :
 
 ```js
 export const FORMSPREE_ENDPOINT = "https://formspree.io/f/xxxxxxxx";
-```
+``` -->
 
 ## Préférences utilisateur
 
